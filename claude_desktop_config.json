@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ecostream": {
+      "command": "python3",
+      "args": ["/PAD/NAAR/ecostream-mcp/server.py"],
+      "env": {
+        "ECOSTREAM_HOST": "192.168.X.X",
+        "ECOSTREAM_PORT": "80",
+        "ECOSTREAM_STREAM": "/stream",
+        "ECOSTREAM_CONFIG": "/config"
+      }
+    }
+  }
+}
