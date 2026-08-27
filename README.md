@@ -82,7 +82,7 @@ All settings are passed as environment variables:
 
 | Variable | Default | Description |
 |---|---|---|
-| `ECOSTREAM_HOST` | `192.168.17.253` | IP address of your EcoStream |
+| `ECOSTREAM_HOST` | `192.168.1.100` | IP address of your EcoStream |
 | `ECOSTREAM_PORT` | `80` | HTTP port |
 | `ECOSTREAM_STREAM` | `/stream` | Endpoint for reading state |
 | `ECOSTREAM_CONFIG` | `/config` | Endpoint for sending commands |
